@@ -1353,3 +1353,562 @@ animation: fadeIn 0.5s ease-in-out;
 
 /* O quadro de Recursos Úteis do hero foi removido: ele duplicava a seção
    "Recursos Úteis" que já existe na página. */
+
+/* ============ VERSÃO COMERCIAL: AULAS, QUIZ, GLOSSÁRIO E PLANOS ============ */
+.secao-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    font-size: 1.1rem;
+    color: var(--cor-texto-claro);
+}
+
+.hero-confianca {
+    margin-top: 20px;
+    font-size: 0.95rem;
+    color: var(--cor-texto-claro);
+}
+
+/* Como funciona */
+.como-funciona {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.passo {
+    background-color: var(--cor-branca);
+    border-radius: var(--borda-radius);
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: var(--sombra-card);
+}
+
+.passo-numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(to right, var(--cor-primaria), var(--cor-secundaria));
+    color: var(--cor-branca);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.passo h3 {
+    font-size: 1.15rem;
+    color: var(--cor-secundaria);
+}
+
+/* Progresso do aluno */
+.progresso-aluno {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    background-color: var(--cor-branca);
+    border-radius: var(--borda-radius);
+    padding: 20px 25px;
+    box-shadow: var(--sombra-card);
+}
+
+.progresso-aluno p {
+    margin-bottom: 10px;
+}
+
+.progresso-barra {
+    height: 14px;
+    background-color: #e0e0e0;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.progresso-preenchimento {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(to right, #2a7f62, #4b6cb7);
+    border-radius: 7px;
+    transition: width 0.5s ease;
+}
+
+/* Aulas */
+.aulas {
+    background-color: var(--cor-branca);
+}
+
+.aulas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.aula {
+    background-color: var(--cor-fundo);
+    border-radius: var(--borda-radius);
+    box-shadow: var(--sombra-card);
+    transition: var(--transicao);
+    display: flex;
+    flex-direction: column;
+    padding: 30px 20px;
+}
+
+.aula:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.aula-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(to right, var(--cor-primaria), var(--cor-secundaria));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.aula-icon i {
+    font-size: 2rem;
+    color: var(--cor-branca);
+}
+
+.aula h3 {
+    font-size: 1.3rem;
+    color: var(--cor-secundaria);
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.aula p {
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.aula-detalhes {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.aula-detalhes li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: var(--cor-texto-claro);
+}
+
+.aula-detalhes i {
+    margin-right: 8px;
+    color: var(--cor-primaria);
+    width: 20px;
+    text-align: center;
+}
+
+.aula-estado {
+    text-align: center;
+    font-weight: 700;
+    color: var(--cor-texto-claro);
+}
+
+.aula-estado.concluida {
+    color: #1e7e34;
+}
+
+.btn-aula {
+    width: 100%;
+}
+
+/* Modal da aula */
+.aula-contador {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--cor-primaria);
+    margin-bottom: 5px;
+}
+
+.aula-progresso {
+    height: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.aula-progresso div {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(to right, #2a7f62, #4b6cb7);
+    transition: width 0.4s ease;
+}
+
+#aula-conteudo h4 {
+    font-size: 1.4rem;
+    color: var(--cor-secundaria);
+    margin-bottom: 15px;
+}
+
+#aula-conteudo p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.aula-botoes {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.aula-botoes .btn {
+    flex: 1;
+}
+
+.aula-botoes .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-imprimir {
+    width: 100%;
+    margin-top: 15px;
+    background: transparent;
+    color: var(--cor-primaria);
+    border: 2px solid var(--cor-primaria);
+}
+
+.btn-imprimir:hover {
+    background: var(--cor-primaria);
+    color: var(--cor-branca);
+}
+
+/* Quiz */
+.quiz-inicio,
+.quiz-resultado {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: var(--cor-branca);
+    border-radius: var(--borda-radius);
+    padding: 30px;
+    box-shadow: var(--sombra-card);
+    text-align: center;
+}
+
+.quiz-inicio p {
+    margin-bottom: 15px;
+}
+
+.quiz-pergunta {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: var(--cor-branca);
+    border-radius: var(--borda-radius);
+    padding: 30px;
+    box-shadow: var(--sombra-card);
+}
+
+.quiz-contador {
+    font-weight: 700;
+    color: var(--cor-primaria);
+    margin-bottom: 10px;
+}
+
+.quiz-progresso {
+    height: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.quiz-progresso div {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(to right, #2a7f62, #4b6cb7);
+    transition: width 0.4s ease;
+}
+
+#quiz-enunciado {
+    font-size: 1.3rem;
+    color: var(--cor-secundaria);
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.quiz-opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.quiz-opcao {
+    width: 100%;
+    padding: 15px 20px;
+    text-align: left;
+    font-size: 1.05rem;
+    font-family: inherit;
+    background-color: var(--cor-fundo);
+    border: 2px solid #ddd;
+    border-radius: var(--borda-radius);
+    cursor: pointer;
+    transition: var(--transicao);
+}
+
+.quiz-opcao:hover:not(:disabled) {
+    border-color: var(--cor-primaria);
+    background-color: #eef2fb;
+}
+
+.quiz-opcao:disabled {
+    cursor: default;
+}
+
+.quiz-opcao.certa {
+    border-color: #1e7e34;
+    background-color: #e6f4ea;
+    font-weight: 700;
+}
+
+.quiz-opcao.errada {
+    border-color: #b3261e;
+    background-color: #fdecea;
+}
+
+.quiz-feedback {
+    padding: 15px 20px;
+    border-radius: var(--borda-radius);
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.quiz-feedback.acerto {
+    background-color: #e6f4ea;
+    color: #1e7e34;
+    border: 1px solid #a3d9a5;
+}
+
+.quiz-feedback.erro {
+    background-color: #fdecea;
+    color: #b3261e;
+    border: 1px solid #f5c6cb;
+}
+
+#quiz-proxima {
+    width: 100%;
+}
+
+#quiz-pontuacao {
+    font-size: 1.6rem;
+    color: var(--cor-secundaria);
+}
+
+.quiz-resultado p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* Glossário */
+.glossario {
+    background-color: var(--cor-branca);
+}
+
+.glossario-busca {
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.glossario-busca label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--cor-secundaria);
+}
+
+.glossario-busca input {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #ddd;
+    border-radius: var(--borda-radius);
+    font-size: 1.1rem;
+    font-family: inherit;
+}
+
+.glossario-busca input:focus {
+    border-color: var(--cor-primaria);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(75, 108, 183, 0.2);
+}
+
+.glossario-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.termo {
+    background-color: var(--cor-fundo);
+    border-radius: var(--borda-radius);
+    padding: 20px;
+    box-shadow: var(--sombra-card);
+}
+
+.termo h3 {
+    font-size: 1.15rem;
+    color: var(--cor-secundaria);
+    margin-bottom: 10px;
+}
+
+.termo p {
+    margin: 0;
+}
+
+.glossario-vazio {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--cor-texto-claro);
+}
+
+/* Planos */
+.planos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.plano {
+    background-color: var(--cor-branca);
+    border-radius: var(--borda-radius);
+    box-shadow: var(--sombra-card);
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.plano-destaque {
+    border: 3px solid var(--cor-primaria);
+    transform: scale(1.03);
+}
+
+.plano-selo {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(to right, var(--cor-primaria), var(--cor-secundaria));
+    color: var(--cor-branca);
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 5px 15px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.plano h3 {
+    font-size: 1.4rem;
+    color: var(--cor-secundaria);
+    text-align: center;
+}
+
+.plano-preco {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--cor-primaria);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.plano-preco span {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--cor-texto-claro);
+}
+
+.plano ul {
+    list-style: none;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.plano ul li {
+    padding: 8px 0 8px 30px;
+    position: relative;
+    border-bottom: 1px solid #eee;
+}
+
+.plano ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #1e7e34;
+    font-weight: 700;
+}
+
+.btn-plano {
+    width: 100%;
+}
+
+.planos-garantia {
+    text-align: center;
+    margin-top: 30px;
+    font-weight: 600;
+    color: var(--cor-secundaria);
+}
+
+/* Vídeo dentro do modal de curso */
+.modal-video {
+    margin-bottom: 15px;
+}
+
+.modal-video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: var(--borda-radius);
+}
+
+/* Impressão: só o conteúdo da aula */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #modal-aula.ativo,
+    #modal-aula.ativo * {
+        visibility: visible;
+    }
+
+    #modal-aula.ativo {
+        position: absolute;
+        inset: 0;
+        background: #fff;
+        overflow: visible;
+    }
+
+    #modal-aula .modal-conteudo {
+        box-shadow: none;
+        max-width: 100%;
+        max-height: none;
+    }
+
+    #modal-aula .modal-fechar,
+    #modal-aula .aula-botoes,
+    #modal-aula #aula-imprimir {
+        display: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .plano-destaque {
+        transform: none;
+    }
+
+    .aula-botoes {
+        flex-direction: column;
+    }
+}

@@ -50,10 +50,11 @@
                 </button>
                 <ul id="menu">
                     <li><a href="#inicio" class="nav-link"><i class="fas fa-home"></i> <span>Início</span></a></li>
+                    <li><a href="#aulas" class="nav-link"><i class="fas fa-play-circle"></i> <span>Aulas</span></a></li>
+                    <li><a href="#quiz" class="nav-link"><i class="fas fa-question-circle"></i> <span>Quiz</span></a></li>
                     <li><a href="#cursos" class="nav-link"><i class="fas fa-book"></i> <span>Cursos</span></a></li>
-                    <li><a href="#dicas" class="nav-link"><i class="fas fa-lightbulb"></i> <span>Dicas</span></a></li>
-                    <li><a href="#depoimentos" class="nav-link"><i class="fas fa-comments"></i> <span>Depoimentos</span></a></li>
-                    <li><a href="#recursos-externos" class="nav-link"><i class="fas fa-external-link-alt"></i> <span>Recursos Úteis</span></a></li>
+                    <li><a href="#glossario" class="nav-link"><i class="fas fa-book-open"></i> <span>Glossário</span></a></li>
+                    <li><a href="#planos" class="nav-link"><i class="fas fa-tag"></i> <span>Planos</span></a></li>
                     <li><a href="#contato" class="nav-link"><i class="fas fa-envelope"></i> <span>Contato</span></a></li>
                 </ul>
             </nav>
@@ -67,9 +68,10 @@
                     <h2>Aprenda tecnologia de forma fácil e acessível</h2>
                     <p>Curso especialmente desenvolvido para a terceira idade, com linguagem simples e paciência no ensino.</p>
                     <div class="hero-botoes">
-                        <a href="#cursos" class="btn">Começar a aprender</a>
-                        <a href="https://math4ez.github.io/quiz/" target="_blank" rel="noopener noreferrer" class="btn btn-secundario">Quiz interativo</a>
+                        <a href="#aulas" class="btn">Começar a aprender</a>
+                        <a href="#quiz" class="btn btn-secundario">Quiz interativo</a>
                     </div>
+                    <p class="hero-confianca">Aulas gratuitas para começar • Sem cadastro • Tudo em português simples</p>
                 </div>
                 <div class="hero-imagem">
                     <img src="imagens/hero.jpg" alt="Idosos usando tablets e smartphones com sorrisos" width="1200" height="800" loading="eager">
@@ -208,6 +210,110 @@
     </div>
 </section>
 
+        <section class="aulas" id="aulas">
+            <div class="container">
+                <h2>Aulas gratuitas</h2>
+                <p class="secao-intro">Aprenda fazendo: cada aula é um passo a passo simples, que você faz no seu ritmo. Ao terminar, marque como concluída e acompanhe seu progresso.</p>
+
+                <div class="como-funciona">
+                    <div class="passo">
+                        <span class="passo-numero" aria-hidden="true">1</span>
+                        <h3>Escolha uma aula</h3>
+                        <p>Comece pela que você mais precisa, sem ordem obrigatória.</p>
+                    </div>
+                    <div class="passo">
+                        <span class="passo-numero" aria-hidden="true">2</span>
+                        <h3>Siga o passo a passo</h3>
+                        <p>Um passo de cada vez, com letras grandes e explicação simples.</p>
+                    </div>
+                    <div class="passo">
+                        <span class="passo-numero" aria-hidden="true">3</span>
+                        <h3>Teste no quiz</h3>
+                        <p>Confira o que aprendeu e ganhe confiança para usar sozinho.</p>
+                    </div>
+                </div>
+
+                <div class="progresso-aluno" id="progresso-aluno">
+                    <p><strong>Seu progresso:</strong> <span id="progresso-texto">0 de 3 aulas concluídas</span></p>
+                    <div class="progresso-barra" role="progressbar" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" aria-label="Progresso nas aulas" id="progresso-barra">
+                        <div class="progresso-preenchimento" id="progresso-preenchimento"></div>
+                    </div>
+                </div>
+
+                <div class="aulas-grid" id="aulas-grid">
+                    <article class="aula" data-aula="whatsapp-mensagem">
+                        <div class="aula-icon" aria-hidden="true">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>Mandar mensagem no WhatsApp</h3>
+                        <p>Do zero: abrir o aplicativo, escolher a pessoa e enviar sua primeira mensagem, foto e áudio.</p>
+                        <ul class="aula-detalhes">
+                            <li><i class="fas fa-list-ol" aria-hidden="true"></i> 6 passos</li>
+                            <li><i class="fas fa-clock" aria-hidden="true"></i> 10 minutos</li>
+                        </ul>
+                        <p class="aula-estado" data-estado>Não iniciada</p>
+                        <button class="btn btn-aula" data-abrir-aula="whatsapp-mensagem">Começar aula</button>
+                    </article>
+
+                    <article class="aula" data-aula="videochamada">
+                        <div class="aula-icon" aria-hidden="true">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3>Fazer uma videochamada</h3>
+                        <p>Ver e falar com quem está longe: como ligar com vídeo, aceitar uma chamada e desligar sem medo.</p>
+                        <ul class="aula-detalhes">
+                            <li><i class="fas fa-list-ol" aria-hidden="true"></i> 5 passos</li>
+                            <li><i class="fas fa-clock" aria-hidden="true"></i> 10 minutos</li>
+                        </ul>
+                        <p class="aula-estado" data-estado>Não iniciada</p>
+                        <button class="btn btn-aula" data-abrir-aula="videochamada">Começar aula</button>
+                    </article>
+
+                    <article class="aula" data-aula="identificar-golpe">
+                        <div class="aula-icon" aria-hidden="true">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Identificar um golpe</h3>
+                        <p>Os 5 sinais de uma mensagem falsa — e o que fazer quando receber uma, sem pânico.</p>
+                        <ul class="aula-detalhes">
+                            <li><i class="fas fa-list-ol" aria-hidden="true"></i> 5 passos</li>
+                            <li><i class="fas fa-clock" aria-hidden="true"></i> 10 minutos</li>
+                        </ul>
+                        <p class="aula-estado" data-estado>Não iniciada</p>
+                        <button class="btn btn-aula" data-abrir-aula="identificar-golpe">Começar aula</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="quiz" id="quiz">
+            <div class="container">
+                <h2>Quiz: o que você aprendeu?</h2>
+                <p class="secao-intro">Seis perguntas rápidas sobre as aulas. Não é prova: a cada resposta você vê a explicação na hora.</p>
+
+                <div class="quiz-inicio" id="quiz-inicio">
+                    <p><strong>6 perguntas • sem tempo limite • pode refazer quantas vezes quiser</strong></p>
+                    <p id="quiz-melhor">Sua melhor pontuação: ainda não fez o quiz.</p>
+                    <button class="btn" id="quiz-comecar">Começar o quiz</button>
+                </div>
+
+                <div class="quiz-pergunta" id="quiz-pergunta" hidden>
+                    <p class="quiz-contador" id="quiz-contador">Pergunta 1 de 6</p>
+                    <div class="quiz-progresso"><div id="quiz-progresso-preenchimento"></div></div>
+                    <h3 id="quiz-enunciado"></h3>
+                    <div class="quiz-opcoes" id="quiz-opcoes" role="group" aria-label="Opções de resposta"></div>
+                    <p class="quiz-feedback" id="quiz-feedback" role="status" hidden></p>
+                    <button class="btn" id="quiz-proxima" hidden>Próxima pergunta</button>
+                </div>
+
+                <div class="quiz-resultado" id="quiz-resultado" hidden>
+                    <h3 id="quiz-pontuacao"></h3>
+                    <p id="quiz-mensagem"></p>
+                    <button class="btn" id="quiz-refazer">Refazer o quiz</button>
+                </div>
+            </div>
+        </section>
+
         <section class="dicas" id="dicas">
             <div class="container">
                 <h2>Dicas Rápidas</h2>
@@ -316,6 +422,19 @@
             </div>
         </section>
 
+        <section class="glossario" id="glossario">
+            <div class="container">
+                <h2>Glossário: palavras da tecnologia</h2>
+                <p class="secao-intro">Ouviu uma palavra estranha? Digite aqui e veja o que ela significa, em linguagem simples.</p>
+                <div class="glossario-busca">
+                    <label for="glossario-pesquisa">Buscar palavra:</label>
+                    <input type="search" id="glossario-pesquisa" placeholder="Ex.: aplicativo, senha, nuvem..." autocomplete="off">
+                </div>
+                <div class="glossario-lista" id="glossario-lista"></div>
+                <p class="glossario-vazio" id="glossario-vazio" hidden>Nenhuma palavra encontrada. Tente outra, como "internet" ou "vírus".</p>
+            </div>
+        </section>
+
         <section class="recursos-externos" id="recursos-externos">
             <div class="container">
                 <h2>Recursos Úteis</h2>
@@ -327,8 +446,8 @@
                         </div>
                         <div class="recurso-conteudo">
                             <h3>Quiz Interativo</h3>
-                            <p>Teste seus conhecimentos com nosso quiz sobre tecnologia básica para idosos.</p>
-                            <a href="https://math4ez.github.io/quiz/" target="_blank" rel="noopener noreferrer" class="btn-recurso">Acessar Quiz <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+                            <p>Teste seus conhecimentos com nosso quiz sobre tecnologia básica para idosos, aqui mesmo no site.</p>
+                            <a href="#quiz" class="btn-recurso">Fazer o quiz <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                         </div>
                     </article>
 
@@ -351,6 +470,149 @@
                             <h3>Dicionário Tech</h3>
                             <p>Glossário com termos tecnológicos explicados de forma simples.</p>
                             <a href="https://tecmovi.weebly.com/glossaacuterio.html" target="_blank" rel="noopener noreferrer" class="btn-recurso">Acessar Dicionário <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="planos" id="planos">
+            <div class="container">
+                <h2>Planos</h2>
+                <p class="secao-intro">As aulas gratuitas desta página são só o começo. Para aprender com acompanhamento, escolha um plano — sem fidelidade, cancele quando quiser.</p>
+                <div class="planos-grid">
+                    <article class="plano">
+                        <h3>Aula avulsa</h3>
+                        <p class="plano-preco">R$ 49 <span>por aula</span></p>
+                        <ul>
+                            <li>1 aula ao vivo de 1 hora, só você e o professor</li>
+                            <li>Tema à sua escolha</li>
+                            <li>Resumo impresso da aula</li>
+                            <li>Suporte por WhatsApp por 7 dias</li>
+                        </ul>
+                        <button class="btn btn-plano" data-plano="Aula avulsa (R$ 49 por aula)">Quero este plano</button>
+                    </article>
+
+                    <article class="plano plano-destaque">
+                        <p class="plano-selo">Mais escolhido</p>
+                        <h3>Mensal</h3>
+                        <p class="plano-preco">R$ 149 <span>por mês</span></p>
+                        <ul>
+                            <li>4 aulas ao vivo por mês, em grupo pequeno</li>
+                            <li>Acesso a todas as aulas gravadas</li>
+                            <li>Grupo de dúvidas no WhatsApp</li>
+                            <li>Material impresso em casa</li>
+                            <li>Certificado de conclusão</li>
+                        </ul>
+                        <button class="btn btn-plano" data-plano="Plano Mensal (R$ 149 por mês)">Quero este plano</button>
+                    </article>
+
+                    <article class="plano">
+                        <h3>Para instituições</h3>
+                        <p class="plano-preco">R$ 499 <span>por mês</span></p>
+                        <ul>
+                            <li>Turma de até 15 alunos</li>
+                            <li>Aulas presenciais ou online</li>
+                            <li>Material impresso para todos</li>
+                            <li>Relatório de progresso mensal</li>
+                            <li>Ideal para centros de convivência e igrejas</li>
+                        </ul>
+                        <button class="btn btn-plano" data-plano="Plano Para instituições (R$ 499 por mês)">Quero este plano</button>
+                    </article>
+                </div>
+                <p class="planos-garantia">Garantia de 7 dias: se não gostar da primeira aula, devolvemos o valor.</p>
+            </div>
+        </section>
+
+        <section class="ajuda" id="ajuda">
+            <div class="container">
+                <h2>Deu problema?</h2>
+                <p class="secao-intro">Os problemas mais comuns — e como resolver cada um, passo a passo, sem pânico.</p>
+                <div class="dicas-accordion">
+                    <article class="dica">
+                        <button class="dica-titulo" aria-expanded="false" aria-controls="ajuda1">
+                            <span>Celular sem internet</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dica-conteudo" id="ajuda1">
+                            <p><strong>1.</strong> Veja se o Wi-Fi está ligado: arraste o dedo de cima para baixo na tela e toque no símbolo do Wi-Fi. <strong>2.</strong> Se estiver em casa, desligue o roteador da tomada, espere 30 segundos e ligue de novo. <strong>3.</strong> Se nada resolver, desligue o celular e ligue novamente. Na maioria das vezes, volta sozinho.</p>
+                        </div>
+                    </article>
+
+                    <article class="dica">
+                        <button class="dica-titulo" aria-expanded="false" aria-controls="ajuda2">
+                            <span>Esqueci a senha</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dica-conteudo" id="ajuda2">
+                            <p><strong>1.</strong> Na tela de login, toque em "Esqueci minha senha". <strong>2.</strong> Você vai receber um código por e-mail ou SMS — digite o código no site. <strong>3.</strong> Crie uma senha nova e anote em um caderno guardado em casa. Nunca passe sua senha para ninguém por telefone ou mensagem.</p>
+                        </div>
+                    </article>
+
+                    <article class="dica">
+                        <button class="dica-titulo" aria-expanded="false" aria-controls="ajuda3">
+                            <span>Celular travou</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dica-conteudo" id="ajuda3">
+                            <p><strong>1.</strong> Segure o botão de ligar por 10 segundos até a tela apagar. <strong>2.</strong> Espere 10 segundos e ligue de novo. <strong>3.</strong> Se travar sempre no mesmo aplicativo, desinstale e instale ele novamente. Travar de vez em quando é normal e não quer dizer que o celular quebrou.</p>
+                        </div>
+                    </article>
+
+                    <article class="dica">
+                        <button class="dica-titulo" aria-expanded="false" aria-controls="ajuda4">
+                            <span>Sem espaço para fotos</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dica-conteudo" id="ajuda4">
+                            <p><strong>1.</strong> Abra o Google Fotos e ative o backup (suas fotos ficam guardadas na nuvem). <strong>2.</strong> Depois do backup, use a opção "Liberar espaço" do aplicativo para apagar as cópias do celular. <strong>3.</strong> Apague também vídeos antigos do WhatsApp, que ocupam muito espaço.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq" id="faq">
+            <div class="container">
+                <h2>Perguntas frequentes</h2>
+                <div class="dicas-accordion">
+                    <article class="dica">
+                        <button class="dica-titulo" aria-expanded="false" aria-controls="faq1">
+                            <span>Preciso ter celular ou computador?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dica-conteudo" id="faq1">
+                            <p>Para as aulas gratuitas desta página, basta qualquer celular com internet. Para as aulas ao vivo, o ideal é ter o seu próprio aparelho, mas nas turmas presenciais usamos os computadores do local.</p>
+                        </div>
+                    </article>
+
+                    <article class="dica">
+                        <button class="dica-titulo" aria-expanded="false" aria-controls="faq2">
+                            <span>Nunca mexi com tecnologia. Vou conseguir?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dica-conteudo" id="faq2">
+                            <p>Sim. As aulas foram feitas para quem está começando do zero: um passo de cada vez, sem pressa, e você pode repetir a aula quantas vezes quiser. A maioria dos alunos tem mais de 60 anos e nunca tinha usado um celular.</p>
+                        </div>
+                    </article>
+
+                    <article class="dica">
+                        <button class="dica-titulo" aria-expanded="false" aria-controls="faq3">
+                            <span>As aulas são online ou presenciais?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dica-conteudo" id="faq3">
+                            <p>As aulas gratuitas são aqui no site, no seu ritmo. As aulas dos planos podem ser online, por videochamada, ou presenciais — você escolhe na hora da matrícula.</p>
+                        </div>
+                    </article>
+
+                    <article class="dica">
+                        <button class="dica-titulo" aria-expanded="false" aria-controls="faq4">
+                            <span>Como funciona a garantia de 7 dias?</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dica-conteudo" id="faq4">
+                            <p>Se depois da primeira aula você achar que o curso não é para você, é só avisar em até 7 dias que devolvemos o valor pago, sem perguntas e sem burocracia.</p>
                         </div>
                     </article>
                 </div>
@@ -431,10 +693,13 @@
                     <h4>Links Rápidos</h4>
                     <ul>
                         <li><a href="#inicio">Início</a></li>
+                        <li><a href="#aulas">Aulas gratuitas</a></li>
+                        <li><a href="#quiz">Quiz</a></li>
                         <li><a href="#cursos">Cursos</a></li>
-                        <li><a href="#dicas">Dicas</a></li>
-                        <li><a href="#depoimentos">Depoimentos</a></li>
-                        <li><a href="#recursos-externos">Recursos Úteis</a></li>
+                        <li><a href="#glossario">Glossário</a></li>
+                        <li><a href="#planos">Planos</a></li>
+                        <li><a href="#ajuda">Deu problema?</a></li>
+                        <li><a href="#faq">Perguntas frequentes</a></li>
                         <li><a href="#contato">Contato</a></li>
                     </ul>
                 </div>
@@ -472,6 +737,22 @@
             <h3 id="modal-titulo"></h3>
             <div id="modal-conteudo"></div>
             <button class="btn" id="modal-inscrever">Quero me inscrever</button>
+        </div>
+    </div>
+
+    <!-- Modal da aula passo a passo -->
+    <div class="modal" id="modal-aula" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="aula-titulo">
+        <div class="modal-conteudo">
+            <button class="modal-fechar" aria-label="Fechar aula">&times;</button>
+            <p class="aula-contador" id="aula-contador"></p>
+            <h3 id="aula-titulo"></h3>
+            <div class="aula-progresso"><div id="aula-progresso-preenchimento"></div></div>
+            <div id="aula-conteudo"></div>
+            <div class="aula-botoes">
+                <button class="btn btn-secundario" id="aula-anterior">Passo anterior</button>
+                <button class="btn" id="aula-proximo">Próximo passo</button>
+            </div>
+            <button class="btn btn-imprimir" id="aula-imprimir">Imprimir esta aula</button>
         </div>
     </div>
 

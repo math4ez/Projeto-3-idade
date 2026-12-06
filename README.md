@@ -6,17 +6,24 @@ Site institucional de cursos de tecnologia para a terceira idade, feito com HTML
 
 ![Página inicial — Tecnologia para 3ª idade](docs/screenshots/01-tela-inicial.png)
 
-![Seção de cursos](docs/screenshots/02-cursos.png)
+![Aulas gratuitas com progresso](docs/screenshots/02-aulas.png)
+
+![Planos](docs/screenshots/03-planos.png)
 
 ## O que o site tem
 
+- **Aulas gratuitas no site**: 3 aulas passo a passo (mandar mensagem no WhatsApp, fazer videochamada, identificar um golpe), com progresso salvo no navegador e opção de imprimir a aula.
+- **Quiz no site**: 6 perguntas com explicação imediata a cada resposta e melhor pontuação salva.
+- **Glossário com busca**: 14 termos de tecnologia explicados em linguagem simples.
+- **Planos**: Aula avulsa, Mensal e Para instituições, com garantia de 7 dias; o botão de cada plano leva ao formulário já preenchido com o plano escolhido.
+- **"Deu problema?"**: guia rápido para celular sem internet, senha esquecida, celular travado e falta de espaço.
+- **Perguntas frequentes** em acordeão.
 - **Barra de acessibilidade**: aumentar/diminuir o tamanho da fonte (A+ / A−, com limite e sem alertas), alto contraste e modo leitor (lê um resumo curto da página, não o site inteiro).
-- **Cursos** (cada um com conteúdo próprio no modal "Saiba mais"):
+- **Cursos** (cada um com conteúdo próprio no modal "Saiba mais", e o Celular Básico com vídeo embutido):
   - Celular Básico — 5 horas — YouTube, gratuito
   - Computador para Iniciantes — 8,5 horas — Udemy, curso pago
   - Internet Segura — 12 horas — Fundação Bradesco, gratuito
   - WhatsApp e Videochamadas — no seu ritmo — YouTube, gratuito
-  - Quiz Interativo (demo própria, no GitHub Pages)
 - **Dicas de segurança e uso** em acordeão: como criar uma senha segura, como identificar e-mails falsos, como aumentar o tamanho da letra e como fazer backup de fotos.
 - **Depoimentos** de alunos (Maria Silva, João Santos e Ana Oliveira), com avatares de iniciais.
 - **Recursos úteis**: quiz interativo, videoaulas gratuitas e dicionário tech.
@@ -59,6 +66,10 @@ Projeto-3-idade/
 ├── LICENSE
 └── README.md
 ```
+
+## Versão comercial (dez/2026)
+
+O site virou um produto usável e vendável, não só uma vitrine: aulas gratuitas de verdade dentro do site (passo a passo com progresso salvo e impressão), quiz próprio com feedback e pontuação, glossário com busca, planos com garantia e formulário pré-preenchido, seção "Deu problema?" e FAQ. Os preços dos planos (R$ 49 / R$ 149 / R$ 499) e a garantia de 7 dias são sugestões para ajustar com os valores reais do negócio.
 
 ## Correções (dez/2026)
 
