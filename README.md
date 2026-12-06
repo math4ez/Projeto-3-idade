@@ -10,23 +10,24 @@ Site institucional de cursos de tecnologia para a terceira idade, feito com HTML
 
 ## O que o site tem
 
-- **Barra de acessibilidade**: aumentar/diminuir o tamanho da fonte (A+ / A−), alto contraste e modo leitor.
-- **Cursos** (com carga horária e certificado):
-  - Celular Básico — 5 horas
-  - Computador para Iniciantes — 8,5 horas
-  - Internet Segura — 12 horas
-  - Programação Básica — 4,4 horas
-  - Quiz Interativo
+- **Barra de acessibilidade**: aumentar/diminuir o tamanho da fonte (A+ / A−, com limite e sem alertas), alto contraste e modo leitor (lê um resumo curto da página, não o site inteiro).
+- **Cursos** (cada um com conteúdo próprio no modal "Saiba mais"):
+  - Celular Básico — 5 horas — YouTube, gratuito
+  - Computador para Iniciantes — 8,5 horas — Udemy, curso pago
+  - Internet Segura — 12 horas — Fundação Bradesco, gratuito
+  - WhatsApp e Videochamadas — no seu ritmo — YouTube, gratuito
+  - Quiz Interativo (demo própria, no GitHub Pages)
 - **Dicas de segurança e uso** em acordeão: como criar uma senha segura, como identificar e-mails falsos, como aumentar o tamanho da letra e como fazer backup de fotos.
-- **Depoimentos** de alunos (Maria Silva, João Santos e Ana Oliveira).
-- **Recursos úteis** em carrossel, incluindo o quiz interativo.
-- **Formulário de contato** e menu mobile.
+- **Depoimentos** de alunos (Maria Silva, João Santos e Ana Oliveira), com avatares de iniciais.
+- **Recursos úteis**: quiz interativo, videoaulas gratuitas e dicionário tech.
+- **Formulário de contato** com validação e mensagem de retorno na própria página (sem `alert`) e menu mobile.
 
 ## Tecnologias
 
 - HTML5, CSS3 e JavaScript (sem frameworks e sem build)
 - Font Awesome (ícones) e Google Fonts (Open Sans e Roboto) via CDN
 - GitHub Pages para a demo
+- Foto do hero otimizada no repositório (`imagens/hero.jpg`, 120 KB — era 2,4 MB externa)
 
 ## Como rodar localmente
 
@@ -44,7 +45,7 @@ python3 -m http.server 8000
 # abra http://localhost:8000
 ```
 
-> Para o layout completo é preciso ter internet, porque as fontes e os ícones vêm de CDNs e o logotipo é carregado de um endereço externo.
+> Para o layout completo é preciso ter internet, porque as fontes e os ícones vêm de CDNs e o logotipo é carregado de um endereço externo. Sem internet o site continua funcionando: os botões do carrossel e de voltar ao topo usam caracteres (‹ › ↑) em vez de depender dos ícones.
 
 ## Estrutura de arquivos
 
@@ -53,15 +54,32 @@ Projeto-3-idade/
 ├── index.html   # Estrutura de todas as seções do site
 ├── style.css    # Estilos e responsividade
 ├── script.js    # Menu mobile, acordeão de dicas, acessibilidade e modal de cursos
+├── imagens/
+│   └── hero.jpg # Foto do hero otimizada (120 KB)
 ├── LICENSE
 └── README.md
 ```
 
+## Correções (dez/2026)
+
+- **Redundância removida:** o hero tinha um quadro "Recursos Úteis" em carrossel que duplicava a seção "Recursos Úteis" da página; o botão "Quiz interativo" do hero apontava para a seção errada.
+- **Prévias em branco:** os cartões de recursos embutiam os sites em `iframe`, mas CodePen e Curso em Vídeo bloqueiam incorporação (`X-Frame-Options: SAMEORIGIN`) — as prévias apareciam vazias. Os iframes foram removidos e os cartões agora têm um cabeçalho com ícone; o quiz aponta para a demo própria no GitHub Pages.
+- **"Acessar Curso" abria o modal junto:** o seletor do modal pegava também os links de acesso, então clicar abria o modal E uma nova aba. Agora só o botão "Saiba mais" abre o modal, e o modal mostra o conteúdo de verdade de cada curso (antes era o mesmo texto genérico para os quatro). Os links de cursos do rodapé estavam mortos (`href="#"`) e agora abrem o modal do curso.
+- **Curso fora do tema:** "Programação Básica" foi trocado por "WhatsApp e Videochamadas", muito mais útil para o público do site. Os selos "Certificado" em todos os cursos eram falsos (a playlist do YouTube não dá certificado): agora cada curso mostra a fonte e se é gratuito ou pago.
+- **Depoimentos:** os três usavam a mesma imagem genérica de "usuário", com textos alternativos descrevendo fotos que não existiam; um deles citava um curso ("Celular Avançado") que não existe no site. Agora são avatares com as iniciais e o curso correto.
+- **Formulário:** tinha atributo `netlify` (o site está no GitHub Pages, não no Netlify) e mentia com um `alert` dizendo que a mensagem tinha sido enviada. Agora valida na página, mostra o erro/sucesso em texto e registra a mensagem no navegador, avisando que é uma demonstração.
+- **Modal:** não fechava com Esc, não devolvia o foco e mantinha `aria-hidden="true"` mesmo aberto (leitores de tela o ignoravam). Corrigido, com trava de rolagem do fundo.
+- **CSS quebrado:** havia "Copy" solto no meio de três media queries (resto de cópia), que anulava as regras de responsividade seguintes; o bloco `.recursos-box` estava duplicado; `.btn-curso` tinha duas definições conflitantes; e o menu mobile tinha duas implementações brigando (dropdown por `display` e menu fixo por `left: -100%`). Tudo limpo e unificado.
+- **Erros de console:** o favicon apontava para arquivos que não existiam e o site tentava registrar um service worker (`/sw.js`) que também não existe. O favicon agora é um SVG embutido e o registro do service worker foi removido.
+- **Acessibilidade:** os botões A+/A− usavam `alert` ao bater no limite (agora ficam desativados); o "Leitor" lia o site inteiro, incluindo menus e rodapé (agora lê um resumo curto); o carrossel girava sozinho sem respeitar `prefers-reduced-motion` nem pausa por teclado; as animações de rolagem usavam `scroll` sem limitação (agora usam `IntersectionObserver`).
+- **Leitura:** o texto dos cursos era justificado (espaços irregulares, ruim para a terceira idade) — agora alinhado à esquerda. Foto do hero: 2,4 MB externa → 120 KB no repositório.
+- Contato: removidos o endereço falso ("Rua Exemplo, 123") e os ícones de redes sociais que levavam para lugar nenhum (`href="#"`).
+
 ## Limitações e observações
 
-- **Não há backend.** O formulário de contato apenas simula o envio (mostra um alerta) e a inscrição nos cursos abre um modal — não existe área de aulas nem envio real de dados.
-- O **favicon** referenciado no `index.html` (`imagens/favicon.ico`) **não existe no repositório**; o mesmo vale para a pasta `imagens/` inteira. O logotipo e a foto do hero são carregados de um endereço externo (postimg.cc), então somem se esse endereço sair do ar.
-- Os cursos são apresentados em cartões informativos; não há videoaulas ou material didático dentro do repositório — o link "Videoaulas Gratuitas" aponta para recursos externos.
+- **Não há backend.** O formulário de contato registra a mensagem só neste navegador e a inscrição nos cursos abre um modal — não existe área de aulas nem envio real de dados.
+- Os cursos são apresentados em cartões informativos; não há videoaulas ou material didático dentro do repositório — os links apontam para recursos externos gratuitos ou pagos, conforme indicado em cada cartão.
+- Os dados de contato (telefone e e-mail) são exemplos e precisam ser trocados pelos reais.
 
 ## Autor
 

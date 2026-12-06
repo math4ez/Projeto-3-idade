@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tecnologia para Idosos - Aprendizado Simples</title>
+    <title>Tecnologia para a Terceira Idade - Aprendizado Simples</title>
     <meta name="description" content="Cursos de tecnologia adaptados para a terceira idade. Aprenda a usar celulares, computadores e internet de forma fácil e acessível.">
     
     <!-- Pré-conexão para melhor performance -->
@@ -12,15 +12,14 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
     
     <!-- Meta tags para SEO e redes sociais -->
-    <meta property="og:title" content="Tecnologia para Idosos - Aprendizado Simples">
+    <meta property="og:title" content="Tecnologia para a Terceira Idade - Aprendizado Simples">
     <meta property="og:description" content="Cursos de tecnologia adaptados para a terceira idade.">
     <meta property="og:type" content="website">
+    <meta property="og:image" content="https://math4ez.github.io/Projeto-3-idade/imagens/hero.jpg">
     <meta name="theme-color" content="#2a7f62">
-    
-    <!-- Favicon (adicione seus arquivos favicon na pasta imagens) -->
-    <link rel="icon" href="imagens/favicon.ico" sizes="any">
-    <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="imagens/apple-touch-icon.png">
+
+    <!-- Favicon embutido (antes apontava para arquivos que não existiam) -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a7f62'/%3E%3Ctext x='32' y='44' font-family='Arial, sans-serif' font-size='30' font-weight='bold' fill='white' text-anchor='middle'%3E3%C2%AA%3C/text%3E%3C/svg%3E">
     
     <!-- CSS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" 
@@ -28,9 +27,6 @@
           crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    
-    <!-- Pré-carregar CSS crítico -->
-    <link rel="preload" href="style.css" as="style">
 </head>
 <body>
     <!-- Barra de Acessibilidade melhorada -->
@@ -44,8 +40,8 @@
     <header>
         <div class="container">
             <div class="logo">
-                <img src="https://i.postimg.cc/x8xtncgD/logo-tech.webp" alt="Logo Tecnologia para Idosos" width="50" height="50" loading="lazy">
-                <h1>Tecnologia para <span>3°idade</span></h1>
+                <img src="https://i.postimg.cc/x8xtncgD/logo-tech.webp" alt="Logo Tecnologia para a Terceira Idade" width="50" height="50" loading="lazy">
+                <h1>Tecnologia para a <span>3ª idade</span></h1>
             </div>
             <nav aria-label="Navegação principal">
                 <button id="menu-mobile" aria-expanded="false" aria-controls="menu" aria-label="Menu mobile">
@@ -72,39 +68,11 @@
                     <p>Curso especialmente desenvolvido para a terceira idade, com linguagem simples e paciência no ensino.</p>
                     <div class="hero-botoes">
                         <a href="#cursos" class="btn">Começar a aprender</a>
-                        <a href="#recursos-externos" class="btn btn-secundario">Quiz interativo</a>
+                        <a href="https://math4ez.github.io/quiz/" target="_blank" rel="noopener noreferrer" class="btn btn-secundario">Quiz interativo</a>
                     </div>
-                    
-                    <!-- Quadro de Recursos Úteis -->
-                    <article class="recursos-box" aria-labelledby="recursos-title">
-                        <h3 id="recursos-title">Recursos Úteis</h3>
-                        <div class="recursos-carrossel" aria-live="polite">
-                            <div class="recurso-mini ativo" aria-current="true">
-                                <i class="fas fa-question-circle" aria-hidden="true"></i>
-                                <p><a href="https://codepen.io/Matheus-Brasil-the-sasster/full/mydoLPY" target="_blank">Quiz Interativo</a> - Teste seus conhecimentos</p>
-                            </div>
-                            <div class="recurso-mini">
-                                <i class="fas fa-video" aria-hidden="true"></i>
-                                <p><a href="https://www.cursoemvideo.com/cursos/" target="_blank">Videoaulas Gratuitas</a> - Aprenda online</p>
-                            </div>
-                            <div class="recurso-mini">
-                                <i class="fas fa-book" aria-hidden="true"></i>
-                                <p><a href="https://tecmovi.weebly.com/glossaacuterio.html" target="_blank">Dicionário Tech</a> - Termos explicados</p>
-                            </div>
-                        </div>
-                        <div class="carrossel-controles">
-                            <button class="carrossel-prev" aria-label="Slide anterior"><i class="fas fa-chevron-left"></i></button>
-                            <div class="carrossel-indicadores">
-                                <button aria-label="Slide 1" data-index="0" class="ativo"></button>
-                                <button aria-label="Slide 2" data-index="1"></button>
-                                <button aria-label="Slide 3" data-index="2"></button>
-                            </div>
-                            <button class="carrossel-next" aria-label="Próximo slide"><i class="fas fa-chevron-right"></i></button>
-                        </div>
-                    </article>
                 </div>
                 <div class="hero-imagem">
-                    <img src="https://i.postimg.cc/xjpr3RVR/abc.png" alt="Idosos usando tablets e smartphones com sorrisos" width="600" height="400" loading="eager">
+                    <img src="imagens/hero.jpg" alt="Idosos usando tablets e smartphones com sorrisos" width="1200" height="800" loading="eager">
                 </div>
             </div>
         </section>
@@ -157,10 +125,10 @@
                     <i class="fas fa-mobile-alt"></i>
                 </div>
                 <h3>Celular Básico</h3>
-                <p>Aprenda a usar seu smartphone para as necessidades básicas, de maneira que possam utilizá-los em sua vida cotidiana da forma mais autônoma possível</p>
+                <p>Aprenda a usar o smartphone no dia a dia: ligações, mensagens, fotos e aplicativos, com calma e no seu ritmo.</p>
                 <ul class="curso-detalhes">
                     <li><i class="fas fa-clock" aria-hidden="true"></i> 5 horas</li>
-                    <li><i class="fas fa-user-graduate" aria-hidden="true"></i> Certificado</li>
+                    <li><i class="fab fa-youtube" aria-hidden="true"></i> YouTube • gratuito</li>
                 </ul>
                 <div class="curso-botoes">
                     <a href="https://www.youtube.com/watch?v=BDzmuDpndJ8&list=PLnGeaJwpNExxrp7-LgksEn0PnEVJRg4NW&index=2" target="_blank" rel="noopener noreferrer" class="btn-curso">
@@ -179,8 +147,8 @@
                 <h3>Computador para Iniciantes</h3>
                 <p>Domine o uso do computador: ligar/desligar, navegar na internet, usar programas básicos.</p>
                 <ul class="curso-detalhes">
-                    <li><i class="fas fa-clock" aria-hidden="true"></i> 8.5 horas</li>
-                    <li><i class="fas fa-user-graduate" aria-hidden="true"></i> Certificado</li>
+                    <li><i class="fas fa-clock" aria-hidden="true"></i> 8,5 horas</li>
+                    <li><i class="fas fa-graduation-cap" aria-hidden="true"></i> Udemy • curso pago</li>
                 </ul>
                 <div class="curso-botoes">
                     <a href="https://www.udemy.com/course/informatica-basica-para-iniciantes-de-todas-as-idades/?srsltid=AfmBOop505UzJCBZqlX5AHong1bkdRj5Vny73Yfh29f2IaBPNM-uJnja" target="_blank" rel="noopener noreferrer" class="btn-curso">
@@ -200,7 +168,7 @@
                 <p>Navegue com segurança: identificar golpes, criar senhas seguras, proteger seus dados.</p>
                 <ul class="curso-detalhes">
                     <li><i class="fas fa-clock" aria-hidden="true"></i> 12 horas</li>
-                    <li><i class="fas fa-user-graduate" aria-hidden="true"></i> Certificado</li>
+                    <li><i class="fas fa-award" aria-hidden="true"></i> Fundação Bradesco • gratuito</li>
                 </ul>
                 <div class="curso-botoes">
                     <a href="https://www.ev.org.br/cursos/seguranca-em-tecnologia-da-informacao" target="_blank" rel="noopener noreferrer" class="btn-curso">
@@ -212,18 +180,18 @@
                 </div>
             </article>
             
-            <article class="curso" data-curso="programacao-basica">
+            <article class="curso" data-curso="whatsapp-videochamadas">
                 <div class="curso-icon" aria-hidden="true">
-                    <i class="fas fa-code"></i>
+                    <i class="fab fa-whatsapp"></i>
                 </div>
-                <h3>Programação Básica</h3>
-                <p>Introdução à lógica de programação de forma simples e divertida.</p>
+                <h3>WhatsApp e Videochamadas</h3>
+                <p>Fale com a família todos os dias: mensagens, áudios, fotos, ligações e videochamadas — e aprenda a se proteger de golpes no WhatsApp.</p>
                 <ul class="curso-detalhes">
-                    <li><i class="fas fa-clock" aria-hidden="true"></i> 4.4 horas</li>
-                    <li><i class="fas fa-user-graduate" aria-hidden="true"></i> Certificado</li>
+                    <li><i class="fas fa-clock" aria-hidden="true"></i> No seu ritmo</li>
+                    <li><i class="fab fa-youtube" aria-hidden="true"></i> YouTube • gratuito</li>
                 </ul>
                 <div class="curso-botoes">
-                    <a href="https://www.udemy.com/course/intro-a-logica-de-programacao/?couponCode=2021PM25" target="_blank" rel="noopener noreferrer" class="btn-curso">
+                    <a href="https://www.youtube.com/results?search_query=como+usar+o+whatsapp+para+idosos" target="_blank" rel="noopener noreferrer" class="btn-curso">
                         Acessar Curso <i class="fas fa-external-link-alt"></i>
                     </a>
                     <button class="btn-curso btn-secundario" aria-expanded="false" aria-controls="modal-curso">
@@ -297,7 +265,7 @@
                                 <p>"Aos 72 anos, finalmente consegui me comunicar com meus netos pelo WhatsApp. As aulas são muito pacientes e explicativas!"</p>
                             </blockquote>
                             <div class="depoimento-autor">
-                                <img src="https://img.freepik.com/vetores-premium/icone-da-conta-icone-do-usuario-graficos-vetoriais_292645-552.jpg" alt="Maria Silva sorrindo" width="80" height="80" loading="lazy">
+                                <div class="depoimento-avatar" aria-hidden="true">MS</div>
                                 <div>
                                     <h4>Maria Silva</h4>
                                     <p>Aluna do curso de Celular Básico</p>
@@ -312,7 +280,7 @@
                                 <p>"Nunca é tarde para aprender! Hoje faço minhas compras online e consulto meus exames pelo celular, tudo graças a esse curso."</p>
                             </blockquote>
                             <div class="depoimento-autor">
-                                <img src="https://img.freepik.com/vetores-premium/icone-da-conta-icone-do-usuario-graficos-vetoriais_292645-552.jpg" alt="João Santos usando um tablet" width="80" height="80" loading="lazy">
+                                <div class="depoimento-avatar" aria-hidden="true">JS</div>
                                 <div>
                                     <h4>João Santos</h4>
                                     <p>Aluno do curso de Internet Segura</p>
@@ -327,23 +295,23 @@
                                 <p>"Minha filha mora no exterior e agora conversamos todos os dias por videochamada. Valeu cada minuto do curso!"</p>
                             </blockquote>
                             <div class="depoimento-autor">
-                                <img src="https://img.freepik.com/vetores-premium/icone-da-conta-icone-do-usuario-graficos-vetoriais_292645-552.jpg" alt="Ana Oliveira em videochamada" width="80" height="80" loading="lazy">
+                                <div class="depoimento-avatar" aria-hidden="true">AO</div>
                                 <div>
                                     <h4>Ana Oliveira</h4>
-                                    <p>Aluna do curso de Celular Avançado</p>
+                                    <p>Aluna do curso de Celular Básico</p>
                                 </div>
                             </div>
                         </div>
                     </article>
                 </div>
                 <div class="carrossel-controles">
-                    <button class="carrossel-prev" aria-label="Depoimento anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carrossel-prev" aria-label="Depoimento anterior">‹</button>
                     <div class="carrossel-indicadores">
                         <button aria-label="Depoimento 1" data-index="0" class="ativo"></button>
                         <button aria-label="Depoimento 2" data-index="1"></button>
                         <button aria-label="Depoimento 3" data-index="2"></button>
                     </div>
-                    <button class="carrossel-next" aria-label="Próximo depoimento"><i class="fas fa-chevron-right"></i></button>
+                    <button class="carrossel-next" aria-label="Próximo depoimento">›</button>
                 </div>
             </div>
         </section>
@@ -354,33 +322,19 @@
                 <div class="recursos-grid">
                   
                     <article class="recurso-card">
-                        <div class="preview-container">
-                            <iframe src="https://codepen.io/Matheus-Brasil-the-sasster/full/mydoLPY" 
-                                    loading="lazy"
-                                    class="site-preview"
-                                    title="Quiz de Tecnologia para Idosos"
-                                    aria-label="Visualização do Quiz Interativo de Tecnologia"
-                                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                    allowfullscreen></iframe>
-                            <div class="preview-overlay"></div>
+                        <div class="recurso-preview" aria-hidden="true">
+                            <i class="fas fa-question-circle"></i>
                         </div>
                         <div class="recurso-conteudo">
                             <h3>Quiz Interativo</h3>
                             <p>Teste seus conhecimentos com nosso quiz sobre tecnologia básica para idosos.</p>
-                            <a href="https://codepen.io/Matheus-Brasil-the-sasster/full/mydoLPY" target="_blank" rel="noopener noreferrer" class="btn-recurso">Acessar Quiz <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+                            <a href="https://math4ez.github.io/quiz/" target="_blank" rel="noopener noreferrer" class="btn-recurso">Acessar Quiz <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
                         </div>
                     </article>
-                    
+
                     <article class="recurso-card">
-                        <div class="preview-container">
-                            <iframe src="https://www.cursoemvideo.com/cursos/" 
-                                    loading="lazy"
-                                    class="site-preview"
-                                    title="Cursos de Tecnologia Gratuitos"
-                                    aria-label="Visualização do site Curso em Vídeo"
-                                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                    allowfullscreen></iframe>
-                            <div class="preview-overlay"></div>
+                        <div class="recurso-preview" aria-hidden="true">
+                            <i class="fas fa-video"></i>
                         </div>
                         <div class="recurso-conteudo">
                             <h3>Videoaulas Gratuitas</h3>
@@ -388,34 +342,15 @@
                             <a href="https://www.cursoemvideo.com/cursos/" target="_blank" rel="noopener noreferrer" class="btn-recurso">Acessar Cursos <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
                         </div>
                     </article>
-                  
+
                     <article class="recurso-card">
-                        <div class="preview-container">
-                            <iframe src="https://tecmovi.weebly.com/glossaacuterio.html?utm_source=chatgpt.com" 
-                                    loading="lazy"
-                                    class="site-preview"
-                                    title="Dicionário Tech"
-                                    aria-label="Visualização do site TecMovl"
-                                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                    allowfullscreen></iframe>
-                            <div class="preview-overlay"></div>
+                        <div class="recurso-preview" aria-hidden="true">
+                            <i class="fas fa-book"></i>
                         </div>
                         <div class="recurso-conteudo">
                             <h3>Dicionário Tech</h3>
                             <p>Glossário com termos tecnológicos explicados de forma simples.</p>
-                            <a href="https://tecmovi.weebly.com/glossaacuterio.html?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer" class="btn-recurso">Acessar Dicionário <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
-                        </div>
-                    </article>
-                    
-                    <article class="recurso-card">
-                        <div class="preview-container placeholder">
-                            <i class="fas fa-users" aria-hidden="true"></i>
-                            <p>Comunidade em breve</p>
-                        </div>
-                        <div class="recurso-conteudo">
-                            <h3>Comunidade</h3>
-                            <p>Grupo exclusivo para tirar dúvidas e compartilhar experiências.</p>
-                            <button class="btn-recurso" disabled>Em Breve</button>
+                            <a href="https://tecmovi.weebly.com/glossaacuterio.html" target="_blank" rel="noopener noreferrer" class="btn-recurso">Acessar Dicionário <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
                         </div>
                     </article>
                 </div>
@@ -433,22 +368,13 @@
                             <ul>
                                 <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+5511999999999">(11) 99999-9999</a></li>
                                 <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:contato@tecnologiaparaidosos.com.br">contato@tecnologiaparaidosos.com.br</a></li>
-                                <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Rua Exemplo, 123 - Centro, São Paulo/SP</li>
+                                <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> São Paulo/SP</li>
                                 <li><i class="fas fa-clock" aria-hidden="true"></i> Segunda a Sexta, das 9h às 18h</li>
                             </ul>
                         </address>
-                        
-                        <div class="contato-social">
-                            <h4>Nos acompanhe</h4>
-                            <div class="social-icons">
-                                <a href="#" aria-label="Facebook" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#" aria-label="YouTube" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
-                                <a href="#" aria-label="WhatsApp" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
-                            </div>
-                        </div>
                     </div>
-                    
-                    <form class="contato-form" id="form-contato" netlify>
+
+                    <form class="contato-form" id="form-contato" novalidate>
                         <div class="form-group">
                             <label for="nome">Nome:</label>
                             <input type="text" id="nome" name="nome" required minlength="3" placeholder="Seu nome completo">
@@ -479,7 +405,9 @@
                             <label for="mensagem">Mensagem:</label>
                             <textarea id="mensagem" name="mensagem" rows="5" required minlength="10" placeholder="Escreva sua mensagem aqui"></textarea>
                         </div>
-                        
+
+                        <p class="form-mensagem" id="form-mensagem" role="status" hidden></p>
+
                         <button type="submit" class="btn">Enviar Mensagem</button>
                     </form>
                 </div>
@@ -492,8 +420,8 @@
             <div class="footer-grid">
                 <div class="footer-info">
                     <div class="logo">
-                        <img src="https://i.postimg.cc/x8xtncgD/logo-tech.webp" alt="Logo Tecnologia para Idosos" width="40" height="40" loading="lazy">
-                        <h3>Tecnologia para <span>Idosos</span></h3>
+                        <img src="https://i.postimg.cc/x8xtncgD/logo-tech.webp" alt="Logo Tecnologia para a Terceira Idade" width="40" height="40" loading="lazy">
+                        <h3>Tecnologia para a <span>3ª idade</span></h3>
                     </div>
                     <p>Empoderando a terceira idade através do conhecimento tecnológico.</p>
                     <p><small>&copy; <span id="current-year">2023</span> Tecnologia para Idosos. Todos os direitos reservados.</small></p>
@@ -514,10 +442,10 @@
                 <div class="footer-cursos">
                     <h4>Cursos</h4>
                     <ul>
-                        <li><a href="#" data-curso="celular-basico">Celular Básico</a></li>
-                        <li><a href="#" data-curso="computador-iniciantes">Computador para Iniciantes</a></li>
-                        <li><a href="#" data-curso="internet-segura">Internet Segura</a></li>
-                        <li><a href="#" data-curso="programacao-basica">Programação Básica</a></li>
+                        <li><a href="#cursos" data-curso="celular-basico">Celular Básico</a></li>
+                        <li><a href="#cursos" data-curso="computador-iniciantes">Computador para Iniciantes</a></li>
+                        <li><a href="#cursos" data-curso="internet-segura">Internet Segura</a></li>
+                        <li><a href="#cursos" data-curso="whatsapp-videochamadas">WhatsApp e Videochamadas</a></li>
                     </ul>
                 </div>
                 
@@ -535,7 +463,7 @@
         </div>
     </footer>
 
-    <button id="btn-topo" title="Voltar ao topo" aria-label="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+    <button id="btn-topo" title="Voltar ao topo" aria-label="Voltar ao topo">↑</button>
 
     <!-- Modal melhorado com ARIA -->
     <div class="modal" id="modal-curso" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
@@ -549,18 +477,5 @@
 
     <!-- Scripts com defer para melhor performance -->
     <script src="script.js" defer></script>
-    
-    <!-- Inline script para funcionalidades críticas -->
-    <script>
-        // Atualizar ano no footer
-        document.getElementById('current-year').textContent = new Date().getFullYear();
-        
-        // Pré-carregar funcionalidades
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('/sw.js');
-            });
-        }
-    </script>
 </body>
 </html>
