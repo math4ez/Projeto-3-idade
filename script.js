@@ -1,6 +1,6 @@
 // Tecnologia para a Terceira Idade — interações do site
-// (menu mobile, acordeão de dicas, carrossel de depoimentos, modal de
-// cursos, acessibilidade, formulário de contato e animações de rolagem)
+// (menu mobile, acordeão de dicas, carrossel de depoimentos,
+// acessibilidade, formulário de contato e animações de rolagem)
 
 document.addEventListener('DOMContentLoaded', function() {
     const reduzirMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -71,151 +71,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 top: 0,
                 behavior: reduzirMovimento ? 'auto' : 'smooth'
             });
-        });
-    }
-
-    // ============ DADOS DOS CURSOS (conteúdo do modal) ============
-    // Antes o modal mostrava o mesmo texto genérico para todos os cursos.
-    const CURSOS = {
-        'celular-basico': {
-            titulo: 'Celular Básico',
-            descricao: 'Aprenda a usar o smartphone no dia a dia: ligações, mensagens, fotos e aplicativos, com calma e no seu ritmo.',
-            video: {
-                titulo: 'Educação Digital Tec+ — apresentação (Serpro)',
-                embed: 'https://www.youtube.com/embed/BDzmuDpndJ8'
-            },
-            topicos: [
-                'Ligar, desligar e carregar o celular',
-                'Fazer e receber ligações',
-                'Enviar mensagens e fotos',
-                'Baixar e usar aplicativos',
-                'Ajustar volume, brilho e tamanho da letra'
-            ],
-            duracao: '5 horas',
-            formato: 'YouTube • gratuito'
-        },
-        'computador-iniciantes': {
-            titulo: 'Computador para Iniciantes',
-            descricao: 'Domine o uso do computador: ligar/desligar, navegar na internet, usar programas básicos.',
-            topicos: [
-                'Ligar, desligar e usar mouse e teclado',
-                'Criar pastas e organizar arquivos',
-                'Navegar na internet e pesquisar',
-                'Escrever textos e abrir documentos',
-                'Imprimir e salvar arquivos'
-            ],
-            duracao: '8,5 horas',
-            formato: 'Udemy • curso pago'
-        },
-        'internet-segura': {
-            titulo: 'Internet Segura',
-            descricao: 'Navegue com segurança: identificar golpes, criar senhas seguras, proteger seus dados.',
-            topicos: [
-                'Como reconhecer golpes e mensagens falsas',
-                'Criar senhas fortes e fáceis de lembrar',
-                'Proteger seus dados pessoais',
-                'Compras e bancos online com segurança',
-                'O que fazer se cair em um golpe'
-            ],
-            duracao: '12 horas',
-            formato: 'Fundação Bradesco • gratuito'
-        },
-        'whatsapp-videochamadas': {
-            titulo: 'WhatsApp e Videochamadas',
-            descricao: 'Fale com a família todos os dias: mensagens, áudios, fotos, ligações e videochamadas — e aprenda a se proteger de golpes no WhatsApp.',
-            topicos: [
-                'Baixar e configurar o WhatsApp',
-                'Enviar mensagens, áudios e fotos',
-                'Fazer ligações e videochamadas',
-                'Criar grupos da família',
-                'Identificar golpes no WhatsApp'
-            ],
-            duracao: 'No seu ritmo',
-            formato: 'YouTube • gratuito'
-        }
-    };
-
-    // ============ MODAL DE CURSOS ============
-    const modal = document.getElementById('modal-curso');
-    const modalTitulo = document.getElementById('modal-titulo');
-    const modalConteudo = document.getElementById('modal-conteudo');
-    const modalInscrever = document.getElementById('modal-inscrever');
-    let ultimoFoco = null;
-
-    function abrirModal(cursoId) {
-        if (!modal || !CURSOS[cursoId]) return;
-        const curso = CURSOS[cursoId];
-        ultimoFoco = document.activeElement;
-
-        modalTitulo.textContent = curso.titulo;
-        let conteudoHTML = `
-            <p>${curso.descricao}</p>
-            <h4>Conteúdo do curso:</h4>
-            <ul>
-                ${curso.topicos.map(topico => `<li>${topico}</li>`).join('')}
-            </ul>
-            <p><strong>Duração:</strong> ${curso.duracao}</p>
-            <p><strong>Formato:</strong> ${curso.formato}</p>
-        `;
-        if (curso.video) {
-            conteudoHTML += `
-                <h4>Vídeo para assistir:</h4>
-                <div class="modal-video">
-                    <iframe src="${curso.video.embed}" title="${curso.video.titulo}"
-                        loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowfullscreen></iframe>
-                </div>
-                <p>${curso.video.titulo}</p>
-            `;
-        }
-        modalConteudo.innerHTML = conteudoHTML;
-        modalInscrever.onclick = function() {
-            fecharModal();
-            document.getElementById('assunto').value = 'matricula';
-            document.getElementById('mensagem').value = `Gostaria de me inscrever no curso ${curso.titulo}`;
-            document.getElementById('contato').scrollIntoView({ behavior: reduzirMovimento ? 'auto' : 'smooth' });
-            document.getElementById('nome').focus({ preventScroll: true });
-        };
-
-        modal.classList.add('ativo');
-        modal.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-        modal.querySelector('.modal-fechar').focus();
-    }
-
-    function fecharModal() {
-        if (!modal) return;
-        modal.classList.remove('ativo');
-        modal.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-        if (ultimoFoco && ultimoFoco.focus) ultimoFoco.focus();
-    }
-
-    if (modal) {
-        // Só o botão "Saiba mais" abre o modal. Antes, o seletor pegava
-        // também o link "Acessar Curso": clicando nele, o modal abria E
-        // uma nova aba abria ao mesmo tempo.
-        document.querySelectorAll('button.btn-curso').forEach(botao => {
-            botao.addEventListener('click', function() {
-                const curso = this.closest('.curso');
-                if (curso) abrirModal(curso.dataset.curso);
-            });
-        });
-
-        // Os links do rodapé também abrem o modal do curso.
-        document.querySelectorAll('.footer-cursos a[data-curso]').forEach(link => {
-            link.addEventListener('click', function(e) {
-                e.preventDefault();
-                abrirModal(this.dataset.curso);
-            });
-        });
-
-        modal.querySelector('.modal-fechar').addEventListener('click', fecharModal);
-        modal.addEventListener('click', function(e) {
-            if (e.target === this) fecharModal();
-        });
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape' && modal.classList.contains('ativo')) fecharModal();
         });
     }
 
@@ -512,7 +367,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // ============ ANIMAÇÕES AO ROLAR A PÁGINA ============
-    const elementosAnimar = document.querySelectorAll('.beneficio, .curso, .aula, .plano, .recurso-card, .dica');
+    const elementosAnimar = document.querySelectorAll('.aula, .plano, .termo, .dica');
     if (reduzirMovimento || !('IntersectionObserver' in window)) {
         elementosAnimar.forEach(el => el.classList.add('fade-in'));
     } else {

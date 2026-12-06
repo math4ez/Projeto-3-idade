@@ -12,21 +12,15 @@ Site institucional de cursos de tecnologia para a terceira idade, feito com HTML
 
 ## O que o site tem
 
-- **Aulas gratuitas no site**: 3 aulas passo a passo (mandar mensagem no WhatsApp, fazer videochamada, identificar um golpe), com progresso salvo no navegador e opção de imprimir a aula.
+O site tem 8 seções, diretas e sem enrolação:
+
+- **Aulas gratuitas no site**: 3 aulas passo a passo (mandar mensagem no WhatsApp, fazer videochamada, identificar um golpe), com progresso salvo no navegador e opção de imprimir a aula. No fim da seção, uma lista compacta "Quer se aprofundar?" com 4 cursos externos.
 - **Quiz no site**: 6 perguntas com explicação imediata a cada resposta e melhor pontuação salva.
+- **Depoimentos** de alunos (Maria Silva, João Santos e Ana Oliveira), com avatares de iniciais.
 - **Glossário com busca**: 14 termos de tecnologia explicados em linguagem simples.
 - **Planos**: Aula avulsa, Mensal e Para instituições, com garantia de 7 dias; o botão de cada plano leva ao formulário já preenchido com o plano escolhido.
-- **"Deu problema?"**: guia rápido para celular sem internet, senha esquecida, celular travado e falta de espaço.
-- **Perguntas frequentes** em acordeão.
+- **Ajuda**: dicas rápidas, problemas comuns (celular sem internet, senha esquecida, celular travado, sem espaço) e perguntas frequentes — tudo em um só lugar.
 - **Barra de acessibilidade**: aumentar/diminuir o tamanho da fonte (A+ / A−, com limite e sem alertas), alto contraste e modo leitor (lê um resumo curto da página, não o site inteiro).
-- **Cursos** (cada um com conteúdo próprio no modal "Saiba mais", e o Celular Básico com vídeo embutido):
-  - Celular Básico — 5 horas — YouTube, gratuito
-  - Computador para Iniciantes — 8,5 horas — Udemy, curso pago
-  - Internet Segura — 12 horas — Fundação Bradesco, gratuito
-  - WhatsApp e Videochamadas — no seu ritmo — YouTube, gratuito
-- **Dicas de segurança e uso** em acordeão: como criar uma senha segura, como identificar e-mails falsos, como aumentar o tamanho da letra e como fazer backup de fotos.
-- **Depoimentos** de alunos (Maria Silva, João Santos e Ana Oliveira), com avatares de iniciais.
-- **Recursos úteis**: quiz interativo, videoaulas gratuitas e dicionário tech.
 - **Formulário de contato** com validação e mensagem de retorno na própria página (sem `alert`) e menu mobile.
 
 ## Tecnologias
@@ -70,6 +64,15 @@ Projeto-3-idade/
 ## Versão comercial (dez/2026)
 
 O site virou um produto usável e vendável, não só uma vitrine: aulas gratuitas de verdade dentro do site (passo a passo com progresso salvo e impressão), quiz próprio com feedback e pontuação, glossário com busca, planos com garantia e formulário pré-preenchido, seção "Deu problema?" e FAQ. Os preços dos planos (R$ 49 / R$ 149 / R$ 499) e a garantia de 7 dias são sugestões para ajustar com os valores reais do negócio.
+
+## Simplificação da interface (dez/2026)
+
+O site tinha 13 seções e muito texto. Virou 8, com textos curtos e diretos:
+
+- **Removidas:** Benefícios (texto genérico), Cursos (duplicava as Aulas) e Recursos Úteis (o quiz e o dicionário já existem no site). Os 4 cursos externos viraram uma lista compacta "Quer se aprofundar?" no fim das Aulas.
+- **Fundidas:** Dicas, "Deu problema?" e Perguntas frequentes viraram uma só seção, Ajuda, em 3 subgrupos. Duas dicas repetidas (aumentar a letra e backup) foram cortadas — o conteúdo já existe na barra de acessibilidade e no quiz.
+- **Textos cortados:** hero, aulas, quiz, planos, glossário e contato reescritos de forma direta, sem rodeios.
+- **Design:** paleta unificada em uma só cor de destaque (verde da marca, antes azul + verde misturados), seções mais enxutas (menos espaçamento), `scroll-margin` para a âncora não ficar escondida atrás do cabeçalho fixo, barra de acessibilidade mais compacta no celular e código morto removido (modal de cursos, CSS das seções excluídas).
 
 ## Correções (dez/2026)
 
