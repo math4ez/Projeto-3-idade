@@ -98,3 +98,7 @@ O site tinha 13 seções e muito texto. Virou 8, com textos curtos e diretos:
 ## Autor
 
 [Matheus Brasil](https://github.com/math4ez)
+
+## Licença
+
+© 2026 Matheus Brasil. Todos os direitos reservados. Este código é disponibilizado apenas para visualização no portfólio; não é permitido copiar, usar, modificar ou redistribuir sem autorização prévia.
